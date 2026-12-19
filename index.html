@@ -375,19 +375,50 @@
 
     </footer>
 
+
+    <!-- CK ASSISTANT WIDGET -->
+    <div class="ck-chat-widget" id="ckChatWidget">
+        <section class="ck-chat-panel" id="ckChatPanel" aria-label="CK Assistant chat" aria-hidden="true">
+            <header class="ck-chat-header">
+                <div class="ck-avatar" aria-hidden="true">
+                    <img src="icons/chatbot.png" alt="CK">
+                </div>
+                <div class="ck-chat-identity">
+                    <strong>CK Assistant</strong>
+                    <span><i class="ck-status-dot"></i> Online · AI Assistant</span>
+                </div>
+                <button class="ck-close-chat" id="ckCloseChat" type="button" aria-label="Close chat">×</button>
+            </header>
+            <div class="ck-chat-content" id="ckChatMessages" aria-live="polite">
+                <div class="ck-message ck-message-bot">
+                    Hello! 👋 Welcome to Clement Kipkorir's portfolio. I'm CK Assistant. How can I help you today?
+                </div>
+                <p class="ck-suggestions-label">SUGGESTED QUESTIONS</p>
+                <div class="ck-suggestions">
+                    <button type="button" class="ck-suggestion">Who is Clement Kipkorir?</button>
+                    <button type="button" class="ck-suggestion">What services does he offer?</button>
+                    <button type="button" class="ck-suggestion">What are his technical skills?</button>
+                    <button type="button" class="ck-suggestion">How can I collaborate with him?</button>
+                </div>
+            </div>
+            <form class="ck-chat-form" id="ckChatForm">
+                <label class="ck-visually-hidden" for="ckChatInput">Type your message</label>
+                <input id="ckChatInput" type="text" placeholder="Type your message..." autocomplete="off">
+                <button type="submit" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
+            </form>
+            <div class="ck-chat-footer">
+                <span>Prefer personal assistance?</span>
+                <a href="https://wa.me/254745413126" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> Chat with Clement on WhatsApp</a>
+            </div>
+        </section>
+        <button class="ck-chat-launcher" id="ckChatLauncher" type="button" aria-label="Open CK Assistant" aria-expanded="false">
+            <i class="fas fa-comment-dots ck-launcher-open"></i>
+            <i class="fas fa-times ck-launcher-close"></i>
+            <span class="ck-chat-tooltip">Chat with CK Assistant</span>
+        </button>
+    </div>
+
     <script src="script.js"></script>
-    <!--Start of Tawk.to Script-->
-    <script type="text/javascript">
-    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-    (function(){
-    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-    s1.async=true;
-    s1.src='https://embed.tawk.to/6b236eba8899fc43c475e05b/1ka16h2qb';
-    s1.charset='UTF-8';
-    s1.setAttribute('crossorigin','*');
-    s0.parentNode.insertBefore(s1,s0);
-    })();
-    </script>
-    <!--End of Tawk.to Script-->
+    <!-- Tawk.to temporarily disabled while CK Assistant is tested. Original widget ID: 6b236eba8899fc43c475e05b/1ka16h2qb -->
 </body>
 </html>
